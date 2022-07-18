@@ -1,1 +1,1 @@
-Миксин [modules/_config.scss](modules/_config.scss)
+Миксин [modules/_config.scss](./modules/_config.scss)
