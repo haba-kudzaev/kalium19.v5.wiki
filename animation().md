@@ -1,1 +1,1 @@
-Миксин [modules/_config.scss](./modules/_config.scss)
+Миксин `animation()` является лишь обёрткой над миксином `prefixer()`, который всего-то добавляет CSS-свойству `animation` браузерные префиксы, список которых прописан в файле [modules/_config.scss](https://github.com/91muilak/kalium19/blob/develop/modules/_config.scss) (в нашем случае префиксы прописаны в переменной [`$prfxs_animation`](https://github.com/91muilak/kalium19/blob/6887ae3478555d04daea14f551bc3aaa778284df/modules/_config.scss#L4)).
