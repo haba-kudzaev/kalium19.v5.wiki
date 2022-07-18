@@ -14,7 +14,7 @@ animation($params...)
 ```scss
 .block {
   ...
-  @include animation(myFrames 3s ease-in-out infinite;);
+  @include animation(myFrames 3s ease-in-out infinite);
 }
 
 @include keyframes(myFrames) { ... }
